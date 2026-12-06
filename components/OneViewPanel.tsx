@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { PROJECTS, REFERENCES, EDUCATION, CONTACT } from '@/data/site';
+import { PROJECTS, EDUCATION, CONTACT } from '@/data/site';
 
 type Capability = {
   name: string;

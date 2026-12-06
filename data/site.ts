@@ -218,26 +218,6 @@ export const CERTS: Cert[] = [
   { issuer: 'HackerRank', name: 'JavaScript (Intermediate)' },
 ];
 
-export type Reference = { quote: string; name: string };
-
-export const REFERENCES: Reference[] = [
-  {
-    quote:
-      'Abhishek is a highly dependable Technical Support Engineer. He consistently solves issues efficiently and communicates clearly with both clients and internal teams. His strong technical background and calm approach under pressure make him a reliable asset.',
-    name: 'Anil Sanghavi',
-  },
-  {
-    quote:
-      "Abhishek quickly grasps complex systems and is always ready to take ownership of challenging support tickets. His dedication and problem-solving abilities have had a positive impact on our support team's performance.",
-    name: 'Pawan Dubey',
-  },
-  {
-    quote:
-      "Abhishek worked with us in a support and technical operations role. He showed great initiative in resolving critical issues and often went the extra mile to ensure customer satisfaction. With his growing knowledge in development and automation, he's ready to take on bigger responsibilities.",
-    name: 'Gopal Singh',
-  },
-];
-
 export type Social = { label: string; href: string };
 
 export const SOCIALS: Social[] = [

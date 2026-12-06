@@ -4,7 +4,6 @@ import {
   YAML_LINES,
   EDUCATION,
   CERTS,
-  REFERENCES,
   SOCIALS,
   CONTACT,
 } from '@/data/site';
@@ -161,20 +160,6 @@ export function Credentials() {
                 <span className="crow__dates">verified</span>
                 <span className="crow__go">✓</span>
               </div>
-            ))}
-          </div>
-        </div>
-
-        <div className="credgroup" style={{ marginBottom: 0 }}>
-          <div className="credgroup__label" data-reveal>references</div>
-          <div className="refs" data-stagger>
-            {REFERENCES.map((ref) => (
-              <article key={ref.name} className="ref">
-                <span className="ref__mark">“</span>
-                <p className="ref__d">{ref.quote}</p>
-                <span className="ref__name">{ref.name}</span>
-                <span className="ref__tag">colleague</span>
-              </article>
             ))}
           </div>
         </div>
