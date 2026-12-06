@@ -24924,8 +24924,6 @@ article:focus-visible,
   padding-inline: 0.85rem;
 }
 
-/* ── 84. Remove unwanted circle/oval behind System Status ── */
-
 /* ── 82. Fix: remove badge oval from System Status container ── */
 #oneview .db-status {
   display: flex !important;

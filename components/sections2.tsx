@@ -19,8 +19,8 @@ export function Projects() {
           <span className="eyebrow" data-reveal>
             <span className="idx">03</span> — ls projects/
           </span>
-          <span className="logline" data-reveal>## builds.sh</span>
-          <h2 data-reveal>Selected builds.</h2>
+          <span className="logline" data-reveal>## github-projects.sh</span>
+          <h2 data-reveal>Cloud & DevOps builds.</h2>
         </div>
 
         <div className="projects-grid" data-stagger>

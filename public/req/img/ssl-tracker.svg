@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1120"/>
+      <stop offset="1" stop-color="#101b30"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f43f5e"/>
+      <stop offset="1" stop-color="#fb7185"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="360" fill="url(#bg)"/>
+  <circle cx="640" cy="40" r="180" fill="#f43f5e" opacity="0.08"/>
+  <circle cx="60" cy="330" r="140" fill="#fb7185" opacity="0.07"/>
+  <rect x="40" y="48" width="640" height="2" fill="url(#acc)" opacity="0.6"/>
+  <text x="60" y="120" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">SSL Certificate Expiry Tracker</text>
+  <text x="60" y="152" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#8fa3bf">TLS scan · PEM · reminders</text>
+  <g opacity="0.9">
+    <rect x="60" y="200" width="140" height="64" rx="8" fill="#f43f5e" opacity="0.22" stroke="#f43f5e" stroke-width="1.5"/>
+    <text x="130" y="234" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#f43f5e" text-anchor="middle" font-weight="600">IaC</text>
+    <line x1="200" y1="232" x2="270" y2="232" stroke="#f43f5e" stroke-width="2" opacity="0.7"/>
+    <circle cx="278" cy="232" r="5" fill="#fb7185"/>
+    <line x1="283" y1="232" x2="352" y2="232" stroke="#f43f5e" stroke-width="2" opacity="0.7"/>
+    <rect x="360" y="200" width="150" height="64" rx="8" fill="#fb7185" opacity="0.22" stroke="#fb7185" stroke-width="1.5"/>
+    <text x="435" y="234" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#fb7185" text-anchor="middle" font-weight="600">Cloud</text>
+    <line x1="510" y1="232" x2="578" y2="232" stroke="#f43f5e" stroke-width="2" opacity="0.7"/>
+    <rect x="586" y="200" width="100" height="64" rx="8" fill="#f43f5e" opacity="0.35" stroke="#f43f5e" stroke-width="1.5"/>
+    <text x="636" y="234" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">Ops</text>
+  </g>
+  <text x="60" y="320" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#5d7290">github.com/abhishekverma1996 · terraform · github actions</text>
+</svg>
